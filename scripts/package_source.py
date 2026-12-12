@@ -12,7 +12,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ARCHIVE_ROOT = ROOT.name
+ARCHIVE_ROOT = "loa-maika-home-assistant"
 FIXED_TIMESTAMP = (2026, 8, 17, 0, 0, 0)
 EXCLUDED_PARTS = {
     ".git",
