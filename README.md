@@ -1,12 +1,12 @@
 # MAIKA Speaker for Home Assistant
 
-[![Validate](https://github.com/trankhanhduy2929-beep/loa-maika-home-assistant/actions/workflows/validate.yml/badge.svg)](https://github.com/trankhanhduy2929-beep/loa-maika-home-assistant/actions/workflows/validate.yml)
-[![GitHub Release](https://img.shields.io/github/v/release/trankhanhduy2929-beep/loa-maika-home-assistant)](https://github.com/trankhanhduy2929-beep/loa-maika-home-assistant/releases)
+[![Validate](https://github.com/PentaKingz/HASpeak/actions/workflows/validate.yml/badge.svg)](https://github.com/PentaKingz/HASpeak/actions/workflows/validate.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/PentaKingz/HASpeak)](https://github.com/PentaKingz/HASpeak/releases)
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/docs/faq/custom_repositories/)
 
 
 Custom integration **không chính thức** để kết nối loa MAIKA với Home Assistant qua cloud MAIKA.
-Bản hiện tại: **v1.29.9**.
+Bản hiện tại: **v1.29.10**.
 
 Từ bản `1.29.9`, integration hoàn toàn miễn phí và không còn cơ chế xác minh
 bản quyền hay activation server. Chỉ cần tài khoản MAIKA để kết nối loa.
@@ -15,7 +15,7 @@ bản quyền hay activation server. Chỉ cần tài khoản MAIKA để kết 
 
 Repository cài đặt chính thức của bản custom này:
 
-`https://github.com/trankhanhduy2929-beep/loa-maika-home-assistant`
+`https://github.com/PentaKingz/HASpeak`
 
 [![Mở HACS trên Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=trankhanhduy2929-beep&repository=loa-maika-home-assistant&category=integration)
 
@@ -72,9 +72,11 @@ tính năng tại **MAIKA → Thiết lập → Cấu hình loa** và **Giọng 
 Thêm/xóa tài khoản, tải lại và đăng nhập lại vẫn dùng chức năng chuẩn của
 Home Assistant. Chi tiết xem [docs/PANEL.md](docs/PANEL.md).
 
-Bản `1.29.9` loại bỏ hoàn toàn cơ chế xác minh kích hoạt bằng license key và
-activation server; integration miễn phí, lần cài đầu tiên chỉ cần đăng nhập
-tài khoản MAIKA. Bản `1.29.8` tách phần nhận phản hồi chat khỏi luồng lệnh giọng nói, không để request chat tự đăng nhập lại hay ghi đè lịch sử lệnh giọng nói. Bản `1.29.7` thêm fallback đọc lịch sử hội thoại để panel vẫn hiện câu trả lời của MAIKA khi endpoint AI lỗi. Bản `1.29.6` thêm câu trả lời văn bản của MAIKA trong mục **Trò chuyện** qua endpoint AI của app gốc, vẫn giữ phản hồi TTS làm dự phòng. Bản `1.29.5` sửa integration tự kết nối lại khi event stream gặp lỗi, giữ dữ liệu loa khi REST tạm lỗi và tránh báo **Mất kết nối** sai. Bản `1.29.4` cho chọn bài là phát ngay, thanh thời gian chạy thời gian thực và nút trái tim luôn bấm được khi loa trực tuyến. Bản `1.29.3` thêm thanh tiến trình phát có thời gian, nhận diện bài yêu thích đang phát và đồng bộ trạng thái trái tim với playlist MAIKA. Bản `1.29.2` bỏ thanh mini-player dưới panel, tự tìm playlist **Bài hát yêu thích** khi login thiếu ID và gửi payload thêm bài giống app MAIKA 3.2.3. Bản `1.29.1` sửa offset khi đổi bài, cập nhật ngay bài mới từ thư viện/yêu thích/NhạcCủaTui, hiển thị thể loại Content Store thành thư mục và tách lịch sử nhắc hẹn.
+Bản `1.29.10` đồng bộ với upstream `1.29.9`, cập nhật URL repo sang
+`PentaKingz/HASpeak` và giữ nguyên việc loại bỏ xác minh license key. Không áp
+dụng portal license/DKore của upstream. Bản `1.29.9` loại bỏ hoàn toàn cơ chế
+xác minh kích hoạt bằng license key và activation server; integration miễn phí,
+lần cài đầu tiên chỉ cần đăng nhập tài khoản MAIKA. Bản `1.29.8` tách phần nhận phản hồi chat khỏi luồng lệnh giọng nói, không để request chat tự đăng nhập lại hay ghi đè lịch sử lệnh giọng nói. Bản `1.29.7` thêm fallback đọc lịch sử hội thoại để panel vẫn hiện câu trả lời của MAIKA khi endpoint AI lỗi. Bản `1.29.6` thêm câu trả lời văn bản của MAIKA trong mục **Trò chuyện** qua endpoint AI của app gốc, vẫn giữ phản hồi TTS làm dự phòng. Bản `1.29.5` sửa integration tự kết nối lại khi event stream gặp lỗi, giữ dữ liệu loa khi REST tạm lỗi và tránh báo **Mất kết nối** sai. Bản `1.29.4` cho chọn bài là phát ngay, thanh thời gian chạy thời gian thực và nút trái tim luôn bấm được khi loa trực tuyến. Bản `1.29.3` thêm thanh tiến trình phát có thời gian, nhận diện bài yêu thích đang phát và đồng bộ trạng thái trái tim với playlist MAIKA. Bản `1.29.2` bỏ thanh mini-player dưới panel, tự tìm playlist **Bài hát yêu thích** khi login thiếu ID và gửi payload thêm bài giống app MAIKA 3.2.3. Bản `1.29.1` sửa offset khi đổi bài, cập nhật ngay bài mới từ thư viện/yêu thích/NhạcCủaTui, hiển thị thể loại Content Store thành thư mục và tách lịch sử nhắc hẹn.
 
 Bản `1.28.0` thêm nút trái tim cạnh bài đang phát và service `maika.add_current_to_favorites` để lưu bài MAIKA hiện tại vào **Bài hát yêu thích**.
 
@@ -206,7 +208,7 @@ Repository này hỗ trợ HACS custom repository. Nếu không dùng nút cài 
 thêm thủ công theo bốn bước:
 
 1. Mở **HACS → Integrations → ⋮ → Custom repositories**.
-2. Nhập `https://github.com/trankhanhduy2929-beep/loa-maika-home-assistant`.
+2. Nhập `https://github.com/PentaKingz/HASpeak`.
 3. Chọn category **Integration**, bấm **Add**, rồi chọn **Download**.
 4. Restart Home Assistant và thêm integration **MAIKA Speaker**.
 
@@ -226,13 +228,13 @@ Tải `maika-manual.zip` từ GitHub Release, giải nén vào `/config` và ki�
 
 Sau đó restart Home Assistant.
 
-## File phát hành v1.29.8
+## File phát hành v1.29.10
 
-- `maika.zip` và `maika-v1.29.8-hacs.zip`: gói nội dung integration để lưu trữ;
-  HACS `1.29.8` tải từng tệp nên không dùng các asset này.
-- `maika-manual.zip` và `maika-v1.29.8-manual.zip`: cài thủ công vào `/config`.
+- `maika.zip` và `maika-v1.29.10-hacs.zip`: gói nội dung integration để lưu trữ;
+  HACS `1.29.10` tải từng tệp nên không dùng các asset này.
+- `maika-manual.zip` và `maika-v1.29.10-manual.zip`: cài thủ công vào `/config`.
 - `SHA256SUMS.txt`: checksum SHA-256 của toàn bộ ZIP cài đặt.
-- `loa-maika-home-assistant-v1.29.8-github-source.zip`: source sạch để bàn giao.
+- `loa-maika-home-assistant-v1.29.10-github-source.zip`: source sạch để bàn giao.
 
 ## Cấu hình
 

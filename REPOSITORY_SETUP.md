@@ -5,7 +5,7 @@
 Source này đã được cấu hình cho repository:
 
 ```text
-https://github.com/trankhanhduy2929-beep/loa-maika-home-assistant
+https://github.com/PentaKingz/HASpeak
 ```
 
 Kiểm tra metadata trước mỗi lần push:
@@ -53,7 +53,7 @@ Artifact được tạo trong `dist/`:
 Clone repository, sau đó chép nội dung thư mục bàn giao vào clone nhưng giữ nguyên thư mục `.git`:
 
 ```bash
-git clone https://github.com/trankhanhduy2929-beep/loa-maika-home-assistant.git
+git clone https://github.com/PentaKingz/HASpeak.git
 cd loa-maika-home-assistant
 rsync -a --exclude='.git/' /DUONG_DAN/ket_qua/loa-maika-home-assistant/ ./
 git add -A

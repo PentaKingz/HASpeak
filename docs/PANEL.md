@@ -211,7 +211,7 @@ chỉ cần nhập tài khoản MAIKA.
 
 ## Cập nhật từ bản cũ
 
-Cập nhật custom integration lên `1.29.9`, khởi động lại Home Assistant rồi tải
+Cập nhật custom integration lên `1.29.10`, khởi động lại Home Assistant rồi tải
 lại trang bằng **Ctrl+F5**/mở lại ứng dụng. Không xoá integration, thiết bị
 hoặc cấu hình đã lưu.
 Đây là nâng cấp panel Home Assistant; không cần dịch vụ thanh toán hay

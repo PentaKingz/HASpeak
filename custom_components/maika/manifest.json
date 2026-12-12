@@ -2,17 +2,17 @@
   "domain": "maika",
   "name": "MAIKA Speaker",
   "codeowners": [
-    "@trankhanhduy2929-beep"
+    "@PentaKingz"
   ],
   "config_flow": true,
   "dependencies": [
     "media_source",
     "http"
   ],
-  "documentation": "https://github.com/trankhanhduy2929-beep/loa-maika-home-assistant",
+  "documentation": "https://github.com/PentaKingz/HASpeak",
   "integration_type": "device",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/trankhanhduy2929-beep/loa-maika-home-assistant/issues",
+  "issue_tracker": "https://github.com/PentaKingz/HASpeak/issues",
   "requirements": [],
-  "version": "1.29.9"
+  "version": "1.29.10"
 }

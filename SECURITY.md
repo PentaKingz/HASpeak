@@ -11,7 +11,7 @@
 
 Không mở public issue cho lỗ hổng hoặc dữ liệu bí mật. Dùng GitHub private vulnerability report:
 
-`https://github.com/trankhanhduy2929-beep/loa-maika-home-assistant/security/advisories/new`
+`https://github.com/PentaKingz/HASpeak/security/advisories/new`
 
 Nếu chức năng này chưa bật, liên hệ maintainer bằng kênh riêng được công bố trên GitHub profile.
 

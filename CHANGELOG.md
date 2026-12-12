@@ -2,6 +2,18 @@
 
 Các thay đổi đáng chú ý của dự án được ghi tại đây.
 
+## [1.29.10] - 2026-12-12
+
+### Changed
+
+- Đồng bộ mã nguồn với upstream `1.29.9` (commit `12e0f68`) và giữ nguyên bản
+  miễn phí, không có xác minh license key.
+- Không áp dụng thay đổi portal license/DKore của upstream vì bản này đã loại bỏ
+  hoàn toàn activation server và license key.
+- Cập nhật URL repository, documentation, issue tracker, security advisory và
+  codeowner sang `PentaKingz/HASpeak`.
+- Cập nhật tên file phát hành trong README sang `v1.29.10`.
+
 ## [1.29.9] - 2026-11-11
 
 ### Removed
